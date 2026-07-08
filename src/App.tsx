@@ -9,7 +9,7 @@ import {
   Maximize,
   Star,
   Users,
-  Award,
+  Award,Jujhar Properties 
   ShieldCheck,
   Handshake,
   FileCheck,
